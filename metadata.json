@@ -1,0 +1,6 @@
+{
+  "name": "SmoothRAM",
+  "description": "Real-time RAM pressure monitor, safe background app trimmer, and iPhone-smooth system tuner for Android devices.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

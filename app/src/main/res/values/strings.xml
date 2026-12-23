@@ -1,0 +1,181 @@
+<resources>
+    <string name="app_name">SmoothRAM</string>
+    <string name="tile_label">Trim RAM</string>
+
+    <!-- Notification Channel & Service -->
+    <string name="notif_channel_name">RAM Guard Service</string>
+    <string name="notif_channel_desc">Silent status monitor keeping memory balanced in the background.</string>
+    <string name="notif_action_trim">Trim Now</string>
+    <string name="notif_action_stop">Stop</string>
+
+    <!-- Navigation -->
+    <string name="nav_overview">Overview</string>
+    <string name="nav_apps">Apps</string>
+    <string name="nav_tune">Tune</string>
+
+    <!-- Overview Screen -->
+    <string name="overview_title">Memory</string>
+    <string name="overview_subtitle">Live pressure &amp; balance</string>
+    <string name="pressure_smooth">Smooth</string>
+    <string name="pressure_moderate">Balanced</string>
+    <string name="pressure_tight">Tight</string>
+    <string name="pressure_label">Memory Pressure</string>
+    <string name="action_optimize">Optimize Memory</string>
+    <string name="action_optimizing">Trimming Background…</string>
+    <string name="action_refresh">Refresh telemetry</string>
+    <string name="ram_used_short">Used</string>
+    <string name="ram_free_short">Available</string>
+    <string name="ram_total_short">Total</string>
+    <string name="ram_active_label">Active</string>
+    <string name="ram_cached_label">Cached</string>
+    <string name="ram_swap_label">Swap</string>
+    <string name="ram_buffers_label">Buffers</string>
+    <string name="section_breakdown">Memory Breakdown</string>
+    <string name="section_waveform">Pressure History</string>
+    <string name="section_health">System Health</string>
+    <string name="section_recent_runs">Recent Optimizations</string>
+    <string name="health_thermal">Battery Temp</string>
+    <string name="health_storage">Storage Free</string>
+    <string name="health_cpu">CPU Cores</string>
+    <string name="health_battery">Charge</string>
+    <string name="low_mem_warning">Android reported low memory. Trim idle background apps to keep scrolling smooth.</string>
+    <string name="empty_history_title">No trims yet</string>
+    <string name="empty_history_body">Tap Optimize Memory or start the Background Guard to keep idle apps trimmed automatically.</string>
+
+    <!-- Background Service Card -->
+    <string name="service_card_title">Background Guard</string>
+    <string name="service_running_status">Active • Silent monitor</string>
+    <string name="service_stopped_status">Paused • Manual mode</string>
+    <string name="service_start_action">Start</string>
+    <string name="service_stop_action">Stop</string>
+    <string name="service_4gb_badge">4 GB Tuned</string>
+    <string name="service_balanced_badge">Balanced</string>
+    <string name="service_custom_badge">Custom</string>
+    <string name="service_stats_line">Auto trims run: %1$d • Screen-off sleep enabled</string>
+    <string name="service_notif_needed">Notification permission allows the silent background status bar &amp; instant Trim button.</string>
+
+    <!-- Optimization Result Sheet -->
+    <string name="result_title">Memory Balanced</string>
+    <string name="result_title_steady">Already Smooth</string>
+    <string name="result_freed_label">Reclaimed</string>
+    <string name="result_trimmed_label">Apps trimmed</string>
+    <string name="result_protected_label">Kept warm</string>
+    <string name="result_before_label">Before</string>
+    <string name="result_after_label">After</string>
+    <string name="result_note_reclaimed">Idle background processes were released while keeping your launcher, active app, and protected apps warm.</string>
+    <string name="result_note_steady">Just like iOS, Android keeps frequently used data cached in RAM for instant switching. Your memory is already balanced.</string>
+    <string name="action_done">Done</string>
+
+    <!-- Apps Screen -->
+    <string name="apps_title">Apps</string>
+    <string name="apps_subtitle">Keep favorites warm, manage heavy apps</string>
+    <string name="search_apps_hint">Search apps</string>
+    <string name="filter_all">All</string>
+    <string name="filter_recent">Recent</string>
+    <string name="filter_protected">Keep Warm</string>
+    <string name="usage_access_title">Enable Usage Access</string>
+    <string name="usage_access_body">Helps sort recent apps and ensures the app you are currently using is never trimmed.</string>
+    <string name="usage_access_button">Open Settings</string>
+    <string name="protect_action_desc">Toggle keep warm protection</string>
+    <string name="open_app_info_desc">Open Android App Info</string>
+    <string name="apps_empty_title">No matching apps</string>
+    <string name="apps_empty_body">Try clearing your search or switching to another filter.</string>
+    <string name="app_kept_warm_badge">Warm</string>
+    <string name="app_last_used_never">Tap to manage</string>
+    <string name="app_info_hint">Tap row for Force Stop &amp; Cache</string>
+
+    <!-- Tune Screen -->
+    <string name="tune_title">Smooth Tune</string>
+    <string name="tune_subtitle">4 GB background guard &amp; system access</string>
+    <string name="section_profile">4 GB RAM Engine</string>
+    <string name="profile_four_gb">4 GB Smooth</string>
+    <string name="profile_balanced">Balanced</string>
+    <string name="profile_custom">Custom</string>
+    <string name="profile_four_gb_desc">Tuned for 4 GB phones (like LeBest L2): gentle auto-trim at 72% pressure, 20s screen-on checks, and sleep-safe trimming on screen off.</string>
+    <string name="profile_balanced_desc">Lighter background guard: auto-trim at 80% pressure with 30s checks to preserve long cache warm-up.</string>
+    <string name="profile_custom_desc">Uses your custom high-pressure threshold below with a safe 3-minute cooldown.</string>
+    <string name="section_stealth">Background &amp; Stealth Mode</string>
+    <string name="guard_auto_trim_title">Auto-Trim High Pressure</string>
+    <string name="guard_auto_trim_body">Quietly releases idle background apps when RAM crosses your limit</string>
+    <string name="guard_screen_off_title">Trim on Screen Off</string>
+    <string name="guard_screen_off_body">One gentle cleanup after locking the screen so wake-up stays snappy</string>
+    <string name="guard_hide_icon_title">Hide Home Screen Icon</string>
+    <string name="guard_hide_icon_body">Remove from launcher grid; reopen via notification or Quick Settings tile</string>
+    <string name="hide_icon_dialog_title">Hide Home Screen Icon?</string>
+    <string name="hide_icon_dialog_body">SmoothRAM will keep running silently in the background. You can always open this panel anytime by tapping its notification or long-pressing the Trim RAM Quick Settings tile.</string>
+    <string name="hide_icon_confirm">Hide Icon</string>
+    <string name="hide_icon_cancel">Cancel</string>
+    <string name="section_access">System Access Status</string>
+    <string name="access_note">Android restricts full root/system UID access for regular apps. Grant these official permissions so the background guard stays alive reliably.</string>
+    <string name="access_notifications_title">Notifications</string>
+    <string name="access_notifications_body">Required to display the silent guard service &amp; Trim action</string>
+    <string name="access_battery_title">Unrestricted Battery</string>
+    <string name="access_battery_body">Prevents Android from killing the RAM guard in the background</string>
+    <string name="access_usage_title">Usage Access</string>
+    <string name="access_usage_body">Protects your active app and tracks real recent usage</string>
+    <string name="access_granted">Granted</string>
+    <string name="access_allow">Allow</string>
+    <string name="section_animations">Animation Scales (Live)</string>
+    <string name="anim_window">Window Scale</string>
+    <string name="anim_transition">Transition Scale</string>
+    <string name="anim_animator">Animator Duration</string>
+    <string name="anim_tip_title">Fastest smooth motion setup</string>
+    <string name="anim_tip_body">Set all three scales to 0.5x in Developer Options (or copy the optional ADB command below) for snappy iPhone-like transitions.</string>
+    <string name="action_open_dev_options">Developer Options</string>
+    <string name="action_copy_adb">Copy 0.5x ADB Command</string>
+    <string name="adb_copied_toast">ADB command copied to clipboard</string>
+    <string name="section_shortcuts">System Shortcuts</string>
+    <string name="shortcut_storage_title">Storage Cleanup</string>
+    <string name="shortcut_storage_body">Freeing flash storage speeds up RAM caching</string>
+    <string name="shortcut_battery_title">Battery Optimization</string>
+    <string name="shortcut_battery_body">Control which apps stay active in background</string>
+    <string name="shortcut_display_title">Display &amp; Motion</string>
+    <string name="shortcut_display_body">Adjust refresh rate, brightness, and screen timeout</string>
+    <string name="shortcut_apps_title">Manage All Apps</string>
+    <string name="shortcut_apps_body">Disable unused pre-installed apps to save RAM</string>
+    <string name="section_smart_guard">Smart Preferences</string>
+    <string name="guard_threshold_title">High-Pressure Threshold</string>
+    <string name="guard_haptics_title">Haptic Pulse</string>
+    <string name="guard_haptics_body">Subtle tap feedback when optimization completes</string>
+    <string name="guard_theme_title">Appearance</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="section_device">Device Profile</string>
+    <string name="device_model_label">Model</string>
+    <string name="device_android_label">Android</string>
+    <string name="device_hardware_label">Platform</string>
+    <string name="device_ram_label">Total RAM</string>
+    <string name="device_storage_label">Internal Storage</string>
+    <string name="device_cores_label">Processor</string>
+
+    <!-- LeBest L2 Specific Optimizations -->
+    <string name="l2_badge_active">L2 Tuned</string>
+    <string name="smoothness_score_label">Smoothness Score</string>
+    <string name="swap_thrash_warning">Virtual RAM swap is heavy (%1$d%% used). On LeBest L2 eMMC storage this causes micro-stutter — trim idle apps or disable Memory Extension in System Settings.</string>
+    <string name="storage_low_warning">Internal storage is getting low (%1$d%% free). Keeping at least 15%% free helps keep Unisoc T606 caching fast.</string>
+    <string name="refresh_rate_chip">%1$.0f Hz</string>
+    <string name="upgrade_90hz_hint">Switch to 90 Hz</string>
+    <string name="section_l2_checklist">LeBest L2 Smooth Checklist</string>
+    <string name="chk_refresh_title">90 Hz Display Refresh</string>
+    <string name="chk_refresh_ok">Running at %1$.0f Hz for silky scrolling</string>
+    <string name="chk_refresh_action">Currently %1$.0f Hz — tap to enable 90 Hz in Display</string>
+    <string name="chk_refresh_na">Fixed %1$.0f Hz panel detected</string>
+    <string name="chk_anim_title">0.5x Animation Scales</string>
+    <string name="chk_anim_ok">Snappy transitions active</string>
+    <string name="chk_anim_action">Currently %1$s — set to 0.5x in Developer Options</string>
+    <string name="chk_swap_title">Low Virtual RAM Swap</string>
+    <string name="chk_swap_ok">Swap load is light (%1$d%% used)</string>
+    <string name="chk_swap_action">Heavy swap (%1$d%%) — reduce Memory Extension in Settings</string>
+    <string name="chk_storage_title">Storage Headroom (15%+)</string>
+    <string name="chk_storage_ok">%1$s free (%2$d%%)</string>
+    <string name="chk_storage_action">Only %1$s free — clean large files or unused apps</string>
+    <string name="chk_guard_title">Background RAM Guard</string>
+    <string name="chk_guard_ok">Active silently with screen-off sleep</string>
+    <string name="chk_guard_action">Paused — tap Start on Overview to keep RAM fresh</string>
+    <string name="chk_battery_title">Unrestricted Battery</string>
+    <string name="chk_battery_ok">Protected from Android 14 background killing</string>
+    <string name="chk_battery_action">Tap to allow so guard stays alive on Unisoc T606</string>
+    <string name="action_copy_adb_l2">Copy L2 90Hz + 0.5x ADB</string>
+    <string name="adb_l2_note">Optional PC command sets 0.5x animations and forces 90 Hz peak refresh rate on Android 14.</string>
+</resources>
